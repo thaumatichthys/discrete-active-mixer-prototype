@@ -113,7 +113,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -3922,6 +3921,7 @@
 		(property "Reference" "C18"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "2fcc82e4-073c-40b1-90b7-ab7114e82af9")
 			(effects
 				(font
@@ -3933,6 +3933,7 @@
 		(property "Value" "130p"
 			(at 0 1.16 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "383e0248-b84a-47f7-81be-282d9f043d66")
 			(effects
 				(font
