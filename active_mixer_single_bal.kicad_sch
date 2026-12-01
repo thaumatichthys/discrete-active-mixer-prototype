@@ -1624,6 +1624,12 @@
 		(uuid "09cbb69e-5f34-43fa-8bb2-81f773b93e57")
 	)
 	(junction
+		(at 158.75 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1232e62a-5877-431b-b1f1-429cc043feb1")
+	)
+	(junction
 		(at 135.89 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1640,12 +1646,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2b84edcb-d292-48d1-9585-3271b544b13a")
-	)
-	(junction
-		(at 158.75 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2c4a86ae-4c40-4eaa-8252-4ba4fcaae09c")
 	)
 	(junction
 		(at 138.43 78.74)
@@ -1696,10 +1696,10 @@
 		(uuid "56aa1bfe-a2df-4f71-8191-f98971a7fb5e")
 	)
 	(junction
-		(at 158.75 86.36)
+		(at 158.75 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "56ea8f1a-ec34-45dd-ae63-ecf2d705e90b")
+		(uuid "57ef589d-3cd0-4873-b8cf-dd7930c11114")
 	)
 	(junction
 		(at 88.9 44.45)
@@ -1760,6 +1760,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b64ec3df-00e6-4dce-a678-451f5fa6bfda")
+	)
+	(junction
+		(at 158.75 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bab4c56b-9cfe-4e13-b28c-bf1e7d7bc679")
 	)
 	(junction
 		(at 147.32 105.41)
@@ -1869,16 +1875,6 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 86.36) (xy 166.37 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c3a1fdd-e77b-4318-be04-3ea910b9e84a")
-	)
-	(wire
-		(pts
 			(xy 123.19 63.5) (xy 123.19 100.33)
 		)
 		(stroke
@@ -1916,6 +1912,16 @@
 			(type default)
 		)
 		(uuid "28618804-58cb-4780-97dd-0e9f0e850505")
+	)
+	(wire
+		(pts
+			(xy 158.75 77.47) (xy 158.75 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28c4ee60-acdb-4c21-8003-2f4a39013265")
 	)
 	(wire
 		(pts
@@ -1989,7 +1995,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 71.12) (xy 166.37 71.12)
+			(xy 151.13 71.12) (xy 158.75 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2036,6 +2042,16 @@
 			(type default)
 		)
 		(uuid "3fb921df-9704-4d79-8d3a-2393cbd5a621")
+	)
+	(wire
+		(pts
+			(xy 158.75 85.09) (xy 158.75 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ffe4811-f755-4709-adef-1c410e580c70")
 	)
 	(wire
 		(pts
@@ -2099,16 +2115,6 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 71.12) (xy 158.75 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4de2ec29-250e-4a39-b845-bd0a736e3ef5")
-	)
-	(wire
-		(pts
 			(xy 123.19 133.35) (xy 123.19 132.08)
 		)
 		(stroke
@@ -2166,16 +2172,6 @@
 			(type default)
 		)
 		(uuid "631e6f5f-75cf-4a5b-8e0c-2a502214493d")
-	)
-	(wire
-		(pts
-			(xy 158.75 71.12) (xy 158.75 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "665d03ad-a048-4537-9897-696b438f42b9")
 	)
 	(wire
 		(pts
@@ -2339,16 +2335,6 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 86.36) (xy 158.75 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88e5ac56-370e-4457-b2cf-4df204495987")
-	)
-	(wire
-		(pts
 			(xy 162.56 43.18) (xy 162.56 50.8)
 		)
 		(stroke
@@ -2489,6 +2475,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 71.12) (xy 158.75 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3dd1403-b384-4fc7-8edd-eb496fe36bd1")
+	)
+	(wire
+		(pts
 			(xy 68.58 44.45) (xy 78.74 44.45)
 		)
 		(stroke
@@ -2536,6 +2532,16 @@
 			(type default)
 		)
 		(uuid "bde82164-695f-4f3b-91c5-83e74899d8b3")
+	)
+	(wire
+		(pts
+			(xy 158.75 86.36) (xy 166.37 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bef573f0-5e49-47e8-9aa2-31b8186d7a88")
 	)
 	(wire
 		(pts
@@ -2689,6 +2695,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 78.74) (xy 158.75 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5f4842b-df02-4cf2-836a-daebbcb3f928")
+	)
+	(wire
+		(pts
 			(xy 127 45.72) (xy 135.89 45.72)
 		)
 		(stroke
@@ -2746,6 +2762,16 @@
 			(type default)
 		)
 		(uuid "fae65cf5-641d-4c23-8489-6c82a159b0b4")
+	)
+	(wire
+		(pts
+			(xy 158.75 71.12) (xy 166.37 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fef06cc5-a474-4248-8f89-fd409d339f40")
 	)
 	(label "LO_P"
 		(at 48.26 91.44 0)
@@ -3196,6 +3222,85 @@
 			(project "active_mixer_single_bal"
 				(path "/a7eb86bc-c44d-49f5-b6c8-9d431adc2810"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 158.75 78.74 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "08665119-4639-44d7-9ae8-33326250f753")
+		(property "Reference" "#PWR033"
+			(at 152.4 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 154.94 78.7399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 158.75 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34fb4ded-3828-41d0-8acb-fc0e31253feb")
+		)
+		(instances
+			(project "active_mixer_single_bal"
+				(path "/a7eb86bc-c44d-49f5-b6c8-9d431adc2810"
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -3692,7 +3797,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 158.75 78.74 0)
+		(at 158.75 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3703,7 +3808,7 @@
 		(fields_autoplaced yes)
 		(uuid "34644298-d438-4315-9aee-7001f8b048c1")
 		(property "Reference" "C9"
-			(at 161.29 77.4699 0)
+			(at 161.29 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3714,7 +3819,7 @@
 			)
 		)
 		(property "Value" "68p"
-			(at 161.29 80.0099 0)
+			(at 161.29 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3725,7 +3830,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 158.75 78.74 0)
+			(at 158.75 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3736,7 +3841,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 78.74 0)
+			(at 158.75 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3747,7 +3852,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 158.75 88.9 0)
+			(at 158.75 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6670,6 +6775,88 @@
 			(project "active_mixer_single_bal"
 				(path "/a7eb86bc-c44d-49f5-b6c8-9d431adc2810"
 					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 158.75 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9f0652e4-8c7a-4820-8ad8-b796c2e02025")
+		(property "Reference" "C19"
+			(at 161.29 73.6599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "68p"
+			(at 161.29 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 158.75 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 158.75 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2720b058-85f0-44f6-ad48-bf12dc2fbc89")
+		)
+		(pin "1"
+			(uuid "6bce2e5c-0cdb-463d-a7b2-6867257a05c3")
+		)
+		(instances
+			(project "active_mixer_single_bal"
+				(path "/a7eb86bc-c44d-49f5-b6c8-9d431adc2810"
+					(reference "C19")
 					(unit 1)
 				)
 			)
