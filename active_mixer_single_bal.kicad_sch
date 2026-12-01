@@ -1505,7 +1505,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text_box "Active bias to set tail current to 25mA."
+	(text_box "Active bias to set tail current to 14mA."
 		(exclude_from_sim no)
 		(at 190.5 26.67 0)
 		(size 19.05 8.89)
